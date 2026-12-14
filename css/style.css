@@ -180,12 +180,13 @@ input:focus, select:focus, textarea:focus { border-color: var(--bright); outline
 
 /* Closing band and footer */
 .close { position: relative; overflow-x: clip; background: var(--blue); color: #dbe8fb; padding: 0 var(--gutter) clamp(52px, 6vw, 80px); }
-.swoosh { display: block; width: calc(100% + 2 * var(--gutter) + 2px); max-width: none; margin: -1px calc(-1 * var(--gutter) - 1px) 0; height: clamp(54px, 8vw, 118px); }
+.swoosh { display: block; overflow: visible; width: calc(100% + 2 * var(--gutter)); margin-inline: calc(-1 * var(--gutter)); height: clamp(54px, 8vw, 118px); }
 main:has(> .leaf:last-child) + .close .swoosh path:first-child { fill: var(--leaf); }
 .close .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px; padding-top: clamp(24px, 3vw, 40px); }
 .close .wrap > div:first-child { display: grid; gap: 12px; }
 .foot { padding: 52px var(--gutter) 28px; }
 .foot .cols { display: grid; grid-template-columns: 230px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr); gap: 36px clamp(28px, 4vw, 64px); align-items: start; }
+.foot .cols > img { width: 230px; }
 .foot h2 { font-size: 1.15rem; margin-bottom: 10px; }
 .foot li a { display: inline-block; padding: 5px 0; text-decoration: none; }
 .foot li a:hover { text-decoration: underline; }
