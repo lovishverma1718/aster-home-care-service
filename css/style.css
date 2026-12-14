@@ -179,8 +179,8 @@ input:focus, select:focus, textarea:focus { border-color: var(--bright); outline
 .reach .big { font: 600 clamp(1.7rem, 3vw, 2.15rem)/1.2 var(--body); text-decoration: none; }
 
 /* Closing band and footer */
-.close { position: relative; background: var(--blue); color: #dbe8fb; padding: 0 var(--gutter) clamp(52px, 6vw, 80px); }
-.swoosh { display: block; width: calc(100% + 2 * var(--gutter)); margin-inline: calc(-1 * var(--gutter)); height: clamp(54px, 8vw, 118px); }
+.close { position: relative; overflow-x: clip; background: var(--blue); color: #dbe8fb; padding: 0 var(--gutter) clamp(52px, 6vw, 80px); }
+.swoosh { display: block; width: calc(100% + 2 * var(--gutter) + 2px); max-width: none; margin: -1px calc(-1 * var(--gutter) - 1px) 0; height: clamp(54px, 8vw, 118px); }
 main:has(> .leaf:last-child) + .close .swoosh path:first-child { fill: var(--leaf); }
 .close .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px; padding-top: clamp(24px, 3vw, 40px); }
 .close .wrap > div:first-child { display: grid; gap: 12px; }
@@ -191,6 +191,11 @@ main:has(> .leaf:last-child) + .close .swoosh path:first-child { fill: var(--lea
 .foot li a:hover { text-decoration: underline; }
 .foot .fine { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: .96rem; color: var(--soft); }
 .foot .fine p { max-width: none; }
+.foot .fine { align-items: center; }
+.credit, .credit a { display: inline-flex; align-items: center; gap: 9px; }
+.credit a { min-height: 44px; color: var(--ink); font-weight: 600; text-decoration: none; }
+.credit a:hover { text-decoration: underline; }
+.credit img { width: 38px; }
 .foot address li:last-child { padding: 5px 0; line-height: 1.45; }
 .foot address { font-style: normal; }
 
