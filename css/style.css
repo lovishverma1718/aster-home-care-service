@@ -151,6 +151,7 @@ a:hover { color: var(--green); }
 
 /* Nursing Supervisor introduction */
 .meet { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.meet + .meet { margin-top: clamp(40px, 5vw, 64px); padding-top: clamp(40px, 5vw, 64px); border-top: 1px solid #a9c4e6; }
 .who { display: grid; gap: 10px; justify-items: start; }
 .who .flower { margin-bottom: 14px; }
 .role { font-weight: 600; font-size: 1.2rem; color: var(--green); }
