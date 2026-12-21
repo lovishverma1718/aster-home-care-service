@@ -150,15 +150,13 @@ a:hover { color: var(--green); }
 .nurse .text { display: grid; gap: 16px; }
 
 /* Nursing Supervisor introduction */
-.meet { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
-.meet + .meet { margin-top: clamp(40px, 5vw, 64px); padding-top: clamp(40px, 5vw, 64px); border-top: 1px solid #a9c4e6; }
-.who { display: grid; gap: 10px; justify-items: start; }
-.who .flower { margin-bottom: 14px; }
-.role { font-weight: 600; font-size: 1.2rem; color: var(--green); }
-.letter { display: grid; gap: 18px; }
-.letter .lead { color: var(--ink); }
-.mission { padding-block: 8px; }
+.meet { display: grid; grid-template-columns: minmax(0, 740px) minmax(0, 1fr); gap: clamp(28px, 6vw, 100px); align-items: center; }
+.letter { display: grid; gap: 30px; font-size: 1.2rem; line-height: 1.7; }
+.letter .lead { font-size: inherit; line-height: inherit; color: inherit; }
+.role { margin-top: 10px; font-weight: 600; line-height: 1.4; color: var(--green); }
 .mission strong { display: block; margin-top: 4px; font: 400 clamp(1.45rem, 2.4vw, 1.9rem)/1.25 var(--display); color: var(--blue); }
+.speaks { font-weight: 600; color: var(--blue); }
+.meet .flower { width: 100%; max-width: 300px; justify-self: center; }
 
 /* Questions */
 .faq { border-top: 2px solid var(--blue); }
@@ -232,6 +230,7 @@ main:has(> .leaf:last-child) + .close .swoosh path:first-child { fill: var(--lea
   .nurse-note .wrap { grid-template-columns: 84px minmax(0, 1fr); }
   .nurse-note .say { grid-column: 1 / -1; }
   .flower { width: 84px; }
+  .meet .flower { display: none; }
   .jump { position: static; }
   .jump ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
   .foot .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
