@@ -87,6 +87,7 @@ a:hover { color: var(--green); }
 .nurse-note { background: var(--leaf); }
 .nurse-note .wrap { display: grid; grid-template-columns: 128px minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
 .nurse-note.band { padding-block: clamp(40px, 5vw, 68px); }
+.say { display: grid; gap: 12px; justify-items: start; }
 .flower { width: 128px; }
 
 /* Four main services */
@@ -147,6 +148,16 @@ a:hover { color: var(--green); }
 .nurse { background: var(--deep); color: #dbe8fb; }
 .nurse .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
 .nurse .text { display: grid; gap: 16px; }
+
+/* Nursing Supervisor introduction */
+.meet { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.who { display: grid; gap: 10px; justify-items: start; }
+.who .flower { margin-bottom: 14px; }
+.role { font-weight: 600; font-size: 1.2rem; color: var(--green); }
+.letter { display: grid; gap: 18px; }
+.letter .lead { color: var(--ink); }
+.mission { padding-block: 8px; }
+.mission strong { display: block; margin-top: 4px; font: 400 clamp(1.45rem, 2.4vw, 1.9rem)/1.25 var(--display); color: var(--blue); }
 
 /* Questions */
 .faq { border-top: 2px solid var(--blue); }
@@ -213,12 +224,12 @@ main:has(> .leaf:last-child) + .close .swoosh path:first-child { fill: var(--lea
   html:not(.js) .menu { display: none; }
 }
 @media (max-width: 900px) {
-  .hero .wrap, .split, .nurse .wrap, .contact, .faq-grid, .detail { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .split, .nurse .wrap, .meet, .contact, .faq-grid, .detail { grid-template-columns: minmax(0, 1fr); }
   .hero figure .bloom { right: -22%; top: -18%; }
   .four, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
   .three { grid-template-columns: minmax(0, 1fr); }
   .nurse-note .wrap { grid-template-columns: 84px minmax(0, 1fr); }
-  .nurse-note .wrap > p { grid-column: 1 / -1; }
+  .nurse-note .say { grid-column: 1 / -1; }
   .flower { width: 84px; }
   .jump { position: static; }
   .jump ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
